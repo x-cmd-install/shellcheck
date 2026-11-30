@@ -14,11 +14,11 @@ x install shellcheck
 
 ## Code insight
 
-Total: **18,169** lines of code across **49** files in the top 5 languages.
+Total: **18,171** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 17,050 | 1,861 | 2,460 | 31 |
+| Haskell | 17,052 | 1,861 | 2,460 | 31 |
 | Bash | 349 | 34 | 61 | 9 |
 | Svg | 262 | 0 | 32 | 1 |
 | Dockerfile | 178 | 82 | 56 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.11.0` (2025-08-04)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 40,403 · **Forks**: 1,985 · **Open issues**: 3,044 · **Contributors**: 187
+- **Stars**: 40,406 · **Forks**: 1,985 · **Open issues**: 3,044 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 407 · **Open PRs**: 27 · **Closed issues**: 2019 · **Open issues**: 1025 · **Commits**: 2412
+- **Releases**: 30 · **Merged PRs**: 408 · **Open PRs**: 27 · **Closed issues**: 2020 · **Open issues**: 1024 · **Commits**: 2418
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 12 | 8 | 8 | 3 | 39 |
-| last60d | 2026-09-30 | 0 | 43 | 13 | 20 | 10 | 77 |
-| 90d | 2026-08-31 | 0 | 49 | 15 | 26 | 13 | 89 |
-| last180d | 2026-06-02 | 0 | 61 | 17 | 44 | 23 | 109 |
-| 360d | 2025-12-04 | 0 | 81 | 18 | 83 | 65 | 138 |
-| last720d | 2024-12-09 | 1 | 119 | 19 | 177 | 183 | 358 |
+| 30d | 2026-10-31 | 0 | 12 | 9 | 7 | 3 | 42 |
+| last60d | 2026-10-01 | 0 | 42 | 14 | 20 | 10 | 80 |
+| 90d | 2026-09-01 | 0 | 49 | 16 | 26 | 13 | 92 |
+| last180d | 2026-06-03 | 0 | 62 | 17 | 45 | 22 | 113 |
+| 360d | 2025-12-05 | 0 | 82 | 18 | 84 | 64 | 142 |
+| last720d | 2024-12-10 | 1 | 120 | 19 | 178 | 182 | 364 |
 
 ## Release assets
 
@@ -83,6 +83,25 @@ Lowest-scoring checks:
 | [shellcheck-v0.11.0.linux.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz) | 2.4 MiB | `native/linux/x64` |
 | [shellcheck-v0.11.0.zip](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.zip) | 7.7 MiB | `other` |
 
+## Distribution status
+
+Reported by **145** distros on [repology.org](https://repology.org/project/shellcheck). **66** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.11.0` | ✅ latest |
+| Debian 14 | `0.11.0` | ✅ latest |
+| Debian 13 | `0.10.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.11.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.9.0` | ⚠️ outdated |
+| Arch | `0.11.0` | ✅ latest |
+| Homebrew | `0.11.0` | ✅ latest |
+| Fedora rawhide | `0.11.0` | ✅ latest |
+| Nix unstable | `0.11.0` | ✅ latest |
+| Void | `0.11.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.11.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for shellcheck lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `shellcheck` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +111,4 @@ Install metadata for shellcheck lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:49:31Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:25:15Z._

@@ -14,11 +14,11 @@ x install shellcheck
 
 ## 代码洞察
 
-合计: **18,169** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
+合计: **18,171** 行代码（覆盖前 5 种语言、共 **49** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Haskell | 17,050 | 1,861 | 2,460 | 31 |
+| Haskell | 17,052 | 1,861 | 2,460 | 31 |
 | Bash | 349 | 34 | 61 | 9 |
 | Svg | 262 | 0 | 32 | 1 |
 | Dockerfile | 178 | 82 | 56 | 7 |
@@ -43,27 +43,27 @@ x install shellcheck
 ## 发布
 
 - **最新版本**: `v0.11.0` (2025-08-04)
-- **最近提交**: 2026-11-29
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 40,403 · **Fork**: 1,985 · **开放 issue**: 3,044 · **贡献者**: 187
+- **Star**: 40,406 · **Fork**: 1,985 · **开放 issue**: 3,044 · **贡献者**: 187
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 407 · **开放 PR**: 27 · **已关闭 issue**: 2019 · **开放 issue**: 1025 · **提交数**: 2412
+- **发布数**: 30 · **已合并 PR**: 408 · **开放 PR**: 27 · **已关闭 issue**: 2020 · **开放 issue**: 1024 · **提交数**: 2418
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 12 | 8 | 8 | 3 | 39 |
-| last60d | 2026-09-30 | 0 | 43 | 13 | 20 | 10 | 77 |
-| 90d | 2026-08-31 | 0 | 49 | 15 | 26 | 13 | 89 |
-| last180d | 2026-06-02 | 0 | 61 | 17 | 44 | 23 | 109 |
-| 360d | 2025-12-04 | 0 | 81 | 18 | 83 | 65 | 138 |
-| last720d | 2024-12-09 | 1 | 119 | 19 | 177 | 183 | 358 |
+| 30d | 2026-10-31 | 0 | 12 | 9 | 7 | 3 | 42 |
+| last60d | 2026-10-01 | 0 | 42 | 14 | 20 | 10 | 80 |
+| 90d | 2026-09-01 | 0 | 49 | 16 | 26 | 13 | 92 |
+| last180d | 2026-06-03 | 0 | 62 | 17 | 45 | 22 | 113 |
+| 360d | 2025-12-05 | 0 | 82 | 18 | 84 | 64 | 142 |
+| last720d | 2024-12-10 | 1 | 120 | 19 | 178 | 182 | 364 |
 
 ## Release 资产
 
@@ -83,6 +83,25 @@ x install shellcheck
 | [shellcheck-v0.11.0.linux.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz) | 2.4 MiB | `native/linux/x64` |
 | [shellcheck-v0.11.0.zip](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.zip) | 7.7 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/shellcheck) 上共有 **145** 个发行版报告此项目。**66** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.11.0` | ✅ latest |
+| Debian 14 | `0.11.0` | ✅ latest |
+| Debian 13 | `0.10.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.11.0` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.9.0` | ⚠️ outdated |
+| Arch | `0.11.0` | ✅ latest |
+| Homebrew | `0.11.0` | ✅ latest |
+| Fedora rawhide | `0.11.0` | ✅ latest |
+| Nix unstable | `0.11.0` | ✅ latest |
+| Void | `0.11.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.11.0` | ✅ latest |
+
 ## 改进这些数据
 
 shellcheck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `shellcheck` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -92,4 +111,4 @@ shellcheck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:49:32Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:25:16Z._
