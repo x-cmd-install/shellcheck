@@ -42,46 +42,46 @@ x install shellcheck
 
 ## 发布
 
-- **最新版本**: `v0.11.0` (2025-08-04)
-- **最近提交**: 2026-12-02
+- **最新版本**: `v0.12.0` (2026-12-03)
+- **最近提交**: 2026-12-03
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 40,414 · **Fork**: 1,986 · **开放 issue**: 3,045 · **贡献者**: 187
+- **Star**: 40,419 · **Fork**: 1,989 · **开放 issue**: 3,046 · **贡献者**: 187
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 408 · **开放 PR**: 27 · **已关闭 issue**: 2020 · **开放 issue**: 1025 · **提交数**: 2421
+- **发布数**: 31 · **已合并 PR**: 408 · **开放 PR**: 28 · **已关闭 issue**: 2020 · **开放 issue**: 1026 · **提交数**: 2423
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 12 | 9 | 6 | 4 | 45 |
-| last60d | 2026-10-04 | 0 | 42 | 14 | 20 | 11 | 83 |
-| 90d | 2026-09-04 | 0 | 49 | 16 | 23 | 14 | 95 |
-| last180d | 2026-06-06 | 0 | 62 | 17 | 44 | 23 | 116 |
-| 360d | 2025-12-08 | 0 | 82 | 18 | 83 | 63 | 145 |
-| last720d | 2024-12-13 | 1 | 120 | 19 | 178 | 180 | 367 |
+| 30d | 2026-11-04 | 1 | 11 | 10 | 6 | 5 | 47 |
+| last60d | 2026-10-05 | 1 | 41 | 15 | 20 | 12 | 85 |
+| 90d | 2026-09-05 | 1 | 49 | 17 | 23 | 15 | 97 |
+| last180d | 2026-06-07 | 1 | 62 | 18 | 44 | 24 | 118 |
+| 360d | 2025-12-09 | 1 | 82 | 19 | 83 | 64 | 147 |
+| last720d | 2024-12-14 | 2 | 120 | 20 | 178 | 181 | 369 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [shellcheck-v0.11.0.darwin.aarch64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.gz) | 10.8 MiB | `native/darwin/arm64` |
-| [shellcheck-v0.11.0.darwin.aarch64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz) | 6.9 MiB | `native/darwin/arm64` |
-| [shellcheck-v0.11.0.darwin.x86_64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.x86_64.tar.gz) | 6.4 MiB | `native/darwin/x64` |
-| [shellcheck-v0.11.0.darwin.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.x86_64.tar.xz) | 4.2 MiB | `native/darwin/x64` |
-| [shellcheck-v0.11.0.linux.aarch64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.gz) | 11.1 MiB | `native/linux/arm64` |
-| [shellcheck-v0.11.0.linux.aarch64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.xz) | 6.5 MiB | `native/linux/arm64` |
-| [shellcheck-v0.11.0.linux.armv6hf.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.armv6hf.tar.gz) | 9.6 MiB | `native/linux/arm` |
-| [shellcheck-v0.11.0.linux.armv6hf.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.armv6hf.tar.xz) | 5.6 MiB | `native/linux/arm` |
-| [shellcheck-v0.11.0.linux.riscv64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.riscv64.tar.gz) | 14.4 MiB | `native/linux/riscv64` |
-| [shellcheck-v0.11.0.linux.riscv64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.riscv64.tar.xz) | 8.9 MiB | `native/linux/riscv64` |
-| [shellcheck-v0.11.0.linux.x86_64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.gz) | 3.6 MiB | `native/linux/x64` |
-| [shellcheck-v0.11.0.linux.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz) | 2.4 MiB | `native/linux/x64` |
-| [shellcheck-v0.11.0.zip](https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.zip) | 7.7 MiB | `other` |
+| [shellcheck-v0.12.0.darwin.aarch64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.gz) | 9.1 MiB | `native/darwin/arm64` |
+| [shellcheck-v0.12.0.darwin.aarch64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz) | 5.6 MiB | `native/darwin/arm64` |
+| [shellcheck-v0.12.0.darwin.x86_64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.x86_64.tar.gz) | 1.8 MiB | `native/darwin/x64` |
+| [shellcheck-v0.12.0.darwin.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.x86_64.tar.xz) | 1.2 MiB | `native/darwin/x64` |
+| [shellcheck-v0.12.0.linux.aarch64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.gz) | 2.2 MiB | `native/linux/arm64` |
+| [shellcheck-v0.12.0.linux.aarch64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz) | 1.4 MiB | `native/linux/arm64` |
+| [shellcheck-v0.12.0.linux.armv6hf.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.armv6hf.tar.gz) | 3.0 MiB | `native/linux/arm` |
+| [shellcheck-v0.12.0.linux.armv6hf.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.armv6hf.tar.xz) | 1.8 MiB | `native/linux/arm` |
+| [shellcheck-v0.12.0.linux.riscv64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.riscv64.tar.gz) | 2.5 MiB | `native/linux/riscv64` |
+| [shellcheck-v0.12.0.linux.riscv64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.riscv64.tar.xz) | 1.7 MiB | `native/linux/riscv64` |
+| [shellcheck-v0.12.0.linux.x86_64.tar.gz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.gz) | 1.9 MiB | `native/linux/x64` |
+| [shellcheck-v0.12.0.linux.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz) | 1.4 MiB | `native/linux/x64` |
+| [shellcheck-v0.12.0.zip](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.zip) | 2.0 MiB | `other` |
 
 ## 改进这些数据
 
@@ -92,4 +92,4 @@ shellcheck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T00:25:20Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T03:06:44Z._
