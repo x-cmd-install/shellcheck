@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 40,424 · **Forks**: 1,991 · **Open issues**: 3,047 · **Contributors**: 187
+- **Stars**: 40,427 · **Forks**: 1,991 · **Open issues**: 3,048 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 408 · **Open PRs**: 29 · **Closed issues**: 2020 · **Open issues**: 1027 · **Commits**: 2423
+- **Releases**: 31 · **Merged PRs**: 408 · **Open PRs**: 29 · **Closed issues**: 2020 · **Open issues**: 1028 · **Commits**: 2423
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 10 | 11 | 6 | 6 | 47 |
-| last60d | 2026-10-06 | 1 | 41 | 16 | 20 | 13 | 85 |
-| 90d | 2026-09-06 | 1 | 49 | 18 | 23 | 15 | 97 |
-| last180d | 2026-06-08 | 1 | 62 | 19 | 44 | 25 | 118 |
-| 360d | 2025-12-10 | 1 | 82 | 20 | 83 | 65 | 147 |
-| last720d | 2024-12-15 | 2 | 120 | 21 | 178 | 182 | 363 |
+| 30d | 2026-11-06 | 1 | 10 | 11 | 6 | 7 | 0 |
+| last60d | 2026-10-07 | 1 | 38 | 16 | 20 | 14 | 0 |
+| 90d | 2026-09-07 | 1 | 49 | 18 | 23 | 16 | 0 |
+| last180d | 2026-06-09 | 1 | 62 | 19 | 44 | 25 | 0 |
+| 360d | 2025-12-11 | 1 | 82 | 20 | 83 | 66 | 0 |
+| last720d | 2024-12-16 | 2 | 120 | 21 | 178 | 183 | 363 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for shellcheck lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:26:49Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:56:05Z._
