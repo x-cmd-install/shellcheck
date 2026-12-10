@@ -14,11 +14,11 @@ x install shellcheck
 
 ## Code insight
 
-Total: **18,185** lines of code across **49** files in the top 5 languages.
+Total: **18,257** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 17,065 | 1,861 | 2,462 | 31 |
+| Haskell | 17,137 | 1,882 | 2,467 | 31 |
 | Bash | 349 | 34 | 61 | 9 |
 | Svg | 262 | 0 | 32 | 1 |
 | Dockerfile | 178 | 82 | 56 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.0` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-09
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 40,447 · **Forks**: 1,994 · **Open issues**: 3,049 · **Contributors**: 187
+- **Stars**: 40,452 · **Forks**: 1,994 · **Open issues**: 3,054 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 408 · **Open PRs**: 33 · **Closed issues**: 2022 · **Open issues**: 1027 · **Commits**: 2423
+- **Releases**: 31 · **Merged PRs**: 409 · **Open PRs**: 33 · **Closed issues**: 2024 · **Open issues**: 1030 · **Commits**: 2424
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 10 | 13 | 7 | 6 | 40 |
-| last60d | 2026-10-10 | 1 | 38 | 19 | 19 | 13 | 76 |
-| 90d | 2026-09-10 | 1 | 49 | 21 | 25 | 15 | 95 |
-| last180d | 2026-06-12 | 1 | 61 | 22 | 45 | 24 | 115 |
-| 360d | 2025-12-14 | 1 | 82 | 24 | 84 | 65 | 145 |
-| last720d | 2024-12-19 | 2 | 120 | 25 | 179 | 182 | 363 |
+| 30d | 2026-11-10 | 1 | 9 | 13 | 8 | 10 | 40 |
+| last60d | 2026-10-11 | 1 | 39 | 19 | 21 | 16 | 77 |
+| 90d | 2026-09-11 | 1 | 50 | 21 | 27 | 18 | 96 |
+| last180d | 2026-06-13 | 1 | 61 | 22 | 47 | 27 | 116 |
+| 360d | 2025-12-15 | 1 | 81 | 24 | 86 | 68 | 146 |
+| last720d | 2024-12-20 | 2 | 121 | 25 | 180 | 185 | 364 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for shellcheck lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:48:11Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:41:04Z._
