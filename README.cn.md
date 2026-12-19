@@ -48,22 +48,22 @@ x install shellcheck
 
 ## 流行度
 
-- **Star**: 40,482 · **Fork**: 1,997 · **开放 issue**: 3,059 · **贡献者**: 187
+- **Star**: 40,489 · **Fork**: 1,996 · **开放 issue**: 3,059 · **贡献者**: 187
 
 ## 累计统计
 
-- **发布数**: 31 · **已合并 PR**: 409 · **开放 PR**: 43 · **已关闭 issue**: 2034 · **开放 issue**: 1025 · **提交数**: 2424
+- **发布数**: 31 · **已合并 PR**: 409 · **开放 PR**: 42 · **已关闭 issue**: 2034 · **开放 issue**: 1025 · **提交数**: 2424
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 8 | 24 | 5 | 14 | 26 |
-| last60d | 2026-10-19 | 1 | 23 | 28 | 19 | 19 | 60 |
-| 90d | 2026-09-19 | 1 | 49 | 30 | 27 | 22 | 95 |
-| last180d | 2026-06-21 | 1 | 59 | 32 | 48 | 31 | 114 |
-| 360d | 2025-12-23 | 1 | 81 | 34 | 85 | 70 | 146 |
-| last720d | 2024-12-28 | 2 | 120 | 35 | 181 | 187 | 364 |
+| 30d | 2026-11-19 | 1 | 7 | 24 | 4 | 14 | 26 |
+| last60d | 2026-10-20 | 1 | 22 | 28 | 18 | 19 | 60 |
+| 90d | 2026-09-20 | 1 | 49 | 29 | 27 | 22 | 95 |
+| last180d | 2026-06-22 | 1 | 59 | 32 | 48 | 31 | 114 |
+| 360d | 2025-12-24 | 1 | 81 | 34 | 85 | 69 | 146 |
+| last720d | 2024-12-29 | 2 | 120 | 35 | 181 | 187 | 363 |
 
 ## Release 资产
 
@@ -83,25 +83,6 @@ x install shellcheck
 | [shellcheck-v0.12.0.linux.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz) | 1.4 MiB | `native/linux/x64` |
 | [shellcheck-v0.12.0.zip](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.zip) | 2.0 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/shellcheck) 上共有 **150** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**114** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.11.0` | ⚠️ outdated |
-| Debian 14 | `0.11.0` | ⚠️ outdated |
-| Debian 13 | `0.10.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.11.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.0` | ⚠️ outdated |
-| Arch | `0.12.0` | ✅ latest |
-| Homebrew | `0.12.0` | ✅ latest |
-| Fedora rawhide | `0.11.0` | ⚠️ outdated |
-| Nix unstable | `0.11.0` | ⚠️ outdated |
-| Void | `0.12.0` | ✅ latest |
-| Alpine edge | `0.11.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.12.0` | ✅ latest |
-
 ## 改进这些数据
 
 shellcheck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `shellcheck` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -111,4 +92,4 @@ shellcheck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T06:10:00Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T06:06:46Z._
