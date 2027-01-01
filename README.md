@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 40,673 · **Forks**: 2,014 · **Open issues**: 3,069 · **Contributors**: 187
+- **Stars**: 40,688 · **Forks**: 2,017 · **Open issues**: 3,069 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 409 · **Open PRs**: 63 · **Closed issues**: 2037 · **Open issues**: 1032 · **Commits**: 2424
+- **Releases**: 31 · **Merged PRs**: 409 · **Open PRs**: 67 · **Closed issues**: 2037 · **Open issues**: 1032 · **Commits**: 2424
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 0 | 39 | 4 | 20 | 0 |
-| last60d | 2026-11-01 | 1 | 13 | 46 | 11 | 24 | 50 |
-| 90d | 2026-10-02 | 1 | 43 | 50 | 25 | 30 | 86 |
-| last180d | 2026-07-04 | 1 | 59 | 53 | 45 | 41 | 114 |
-| 360d | 2026-01-05 | 1 | 80 | 54 | 81 | 77 | 142 |
-| last720d | 2025-01-10 | 2 | 118 | 55 | 177 | 193 | 359 |
+| 30d | 2026-12-02 | 1 | 0 | 43 | 4 | 20 | 0 |
+| last60d | 2026-11-02 | 1 | 13 | 50 | 10 | 24 | 50 |
+| 90d | 2026-10-03 | 1 | 43 | 54 | 25 | 30 | 86 |
+| last180d | 2026-07-05 | 1 | 59 | 57 | 45 | 41 | 114 |
+| 360d | 2026-01-06 | 1 | 80 | 58 | 81 | 77 | 142 |
+| last720d | 2025-01-11 | 2 | 118 | 59 | 177 | 192 | 359 |
 
 ## Release assets
 
@@ -83,6 +83,25 @@ Lowest-scoring checks:
 | [shellcheck-v0.12.0.linux.x86_64.tar.xz](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz) | 1.4 MiB | `native/linux/x64` |
 | [shellcheck-v0.12.0.zip](https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.zip) | 2.0 MiB | `other` |
 
+## Distribution status
+
+Reported by **151** distros on [repology.org](https://repology.org/project/shellcheck). **25** are ✅ on the latest upstream release, **112** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.11.0` | ⚠️ outdated |
+| Debian 14 | `0.11.0` | ⚠️ outdated |
+| Debian 13 | `0.10.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.11.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.0` | ⚠️ outdated |
+| Arch | `0.12.0` | ✅ latest |
+| Homebrew | `0.12.0` | ✅ latest |
+| Fedora rawhide | `0.11.0` | ⚠️ outdated |
+| Nix unstable | `0.11.0` | ⚠️ outdated |
+| Void | `0.12.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.12.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for shellcheck lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `shellcheck` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +111,4 @@ Install metadata for shellcheck lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:11Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:34:32Z._
