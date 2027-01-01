@@ -1,43 +1,12 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: shellcheck
-  binname: shellcheck
-  visiblename: shellcheck
-  version: 0.12.0
-  origversion: 0.12.0-9
-  status: newest
-  summary: Shell script analysis tool
-  licenses:
-    - GPL
-- repo: nix_stable_24_05
+- repo: pclinuxos
   srcname: shellcheck
   visiblename: shellcheck
-  version: 0.10.0
-  origversion: null
+  version: 0.11.0
+  origversion: 0.11.0-1pclos2026
   status: outdated
   summary: Shell script analysis tool
-  maintainers:
-    - zowoq@github
-  licenses:
-    - GPL-3.0-only
-- repo: homebrew
-  srcname: shellcheck
-  visiblename: shellcheck
-  version: 0.12.0
-  origversion: null
-  status: newest
-  summary: Static analysis and lint tool, for (ba)sh scripts
-- repo: artix
-  subrepo: world
-  srcname: shellcheck-bin
-  binname: shellcheck-bin
-  visiblename: shellcheck-bin
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
-  summary: Shell script analysis tool (binary release)
-  licenses:
-    - AGPL3
+  categories:
+    - Development/Tools
 - repo: alpine_3_18
   subrepo: community
   srcname: shellcheck
@@ -116,17 +85,6 @@
     - oliver@schinagl.nl
   licenses:
     - GPL-3.0
-- repo: artix_testing
-  subrepo: world-gremlins
-  srcname: shellcheck-bin
-  binname: shellcheck-bin
-  visiblename: shellcheck-bin
-  version: 0.11.0
-  origversion: 0.11.0-1
-  status: outdated
-  summary: Shell script analysis tool (binary release)
-  licenses:
-    - AGPL3
 - repo: alpine_3_21
   subrepo: community
   srcname: shellcheck
@@ -205,6 +163,19 @@
     - oliver@schinagl.nl
   licenses:
     - GPL-3.0-or-later
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: shellcheck
+  binnames:
+    - shellcheck
+  visiblename: shellcheck
+  version: 0.10.0
+  origversion: 0.10.0-1+apertis0
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - helmut@subdivi.de
+    - samueloph@debian.org
 - repo: alpine_3_24
   subrepo: community
   srcname: shellcheck
@@ -242,18 +213,6 @@
   summary: a static analysis tool for shell scripts
   maintainers:
     - oliver@schinagl.nl
-  licenses:
-    - GPL-3.0-or-later
-- repo: carbs
-  subrepo: extra
-  srcname: shellcheck-bin
-  visiblename: shellcheck-bin
-  version: 0.9.0
-  origversion: null
-  status: outdated
-  summary: Static analysis tool for shell scripts
-  maintainers:
-    - cem@carbslinux.org
   licenses:
     - GPL-3.0-or-later
 - repo: alpine_3_25
@@ -366,19 +325,6 @@
     - pkg-haskell-maintainers@lists.alioth.debian.org
     - helmut@subdivi.de
     - samueloph@debian.org
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: shellcheck
-  binnames:
-    - shellcheck
-  visiblename: shellcheck
-  version: 0.10.0
-  origversion: 0.10.0-1+apertis0
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - helmut@subdivi.de
-    - samueloph@debian.org
 - repo: apertis_v2027
   subrepo: v2027dev1/development
   srcname: shellcheck
@@ -398,7 +344,7 @@
   binname: shellcheck
   visiblename: shellcheck
   version: 0.12.0
-  origversion: 0.12.0-9
+  origversion: 0.12.0-12
   status: newest
   summary: Shell script analysis tool
   licenses:
@@ -427,6 +373,40 @@
     - mariakarlsson@aur
   licenses:
     - GPL
+- repo: artix
+  subrepo: world
+  srcname: shellcheck-bin
+  binname: shellcheck-bin
+  visiblename: shellcheck-bin
+  version: 0.10.0
+  origversion: 0.10.0-1
+  status: outdated
+  summary: Shell script analysis tool (binary release)
+  licenses:
+    - AGPL3
+- repo: artix_testing
+  subrepo: world-gremlins
+  srcname: shellcheck-bin
+  binname: shellcheck-bin
+  visiblename: shellcheck-bin
+  version: 0.11.0
+  origversion: 0.11.0-1
+  status: outdated
+  summary: Shell script analysis tool (binary release)
+  licenses:
+    - AGPL3
+- repo: carbs
+  subrepo: extra
+  srcname: shellcheck-bin
+  visiblename: shellcheck-bin
+  version: 0.9.0
+  origversion: null
+  status: outdated
+  summary: Static analysis tool for shell scripts
+  maintainers:
+    - cem@carbslinux.org
+  licenses:
+    - GPL-3.0-or-later
 - repo: chocolatey
   binname: shellcheck
   visiblename: ShellCheck
@@ -613,21 +593,6 @@
     - samueloph@debian.org
   categories:
     - misc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: shellcheck
-  binnames:
-    - shellcheck
-  visiblename: shellcheck
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - helmut@subdivi.de
-    - samueloph@debian.org
-  categories:
-    - misc
 - repo: epel_7
   srcname: ShellCheck
   visiblename: ShellCheck
@@ -698,6 +663,19 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-util
+- repo: nix_stable_24_11
+  srcname: haskellPackages.ShellCheck
+  visiblename: ShellCheck
+  version: 0.10.0
+  origversion: null
+  status: outdated
+  summary: Shell script analysis tool
+  maintainers:
+    - zowoq@github
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
 - repo: exherbo
   subrepo: platypus
   srcname: app-shells/shellcheck-bin
@@ -862,6 +840,19 @@
     - ashish@freebsd.org
   categories:
     - devel
+- repo: nix_stable_24_11
+  srcname: haskellPackages.ShellCheck_0_9_0
+  visiblename: ShellCheck
+  version: 0.9.0
+  origversion: null
+  status: legacy
+  summary: Shell script analysis tool
+  maintainers:
+    - zowoq@github
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
 - repo: gentoo
   srcname: dev-util/shellcheck
   visiblename: dev-util/shellcheck
@@ -922,17 +913,13 @@
     - GPL-3
   categories:
     - Static Analysis
-- repo: manjaro_testing
-  subrepo: extra
+- repo: homebrew
   srcname: shellcheck
-  binname: shellcheck
   visiblename: shellcheck
   version: 0.12.0
-  origversion: 0.12.0-8
+  origversion: null
   status: newest
-  summary: Shell script analysis tool
-  licenses:
-    - GPL
+  summary: Static analysis and lint tool, for (ba)sh scripts
 - repo: homebrew
   srcname: shellcheck
   visiblename: shellcheck
@@ -990,6 +977,19 @@
     - GPL-3+
   categories:
     - dev-util
+- repo: nix_stable_25_05
+  srcname: haskellPackages.ShellCheck
+  visiblename: ShellCheck
+  version: 0.10.0
+  origversion: null
+  status: outdated
+  summary: Shell script analysis tool
+  maintainers:
+    - zowoq@github
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
 - repo: liguros_stable
   srcname: dev-util/shellcheck-bin
   visiblename: dev-util/shellcheck-bin
@@ -1067,6 +1067,52 @@
   summary: Shell script analysis tool
   licenses:
     - GPL
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: shellcheck
+  binname: shellcheck
+  visiblename: shellcheck
+  version: 0.12.0
+  origversion: 0.12.0-12
+  status: newest
+  summary: Shell script analysis tool
+  licenses:
+    - GPL
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: shellcheck
+  binname: shellcheck
+  visiblename: shellcheck
+  version: 0.12.0
+  origversion: 0.12.0-12
+  status: newest
+  summary: Shell script analysis tool
+  licenses:
+    - GPL
+- repo: nix_stable_24_05
+  srcname: haskellPackages.ShellCheck
+  visiblename: ShellCheck
+  version: 0.10.0
+  origversion: null
+  status: outdated
+  summary: Shell script analysis tool
+  maintainers:
+    - zowoq@github
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
+- repo: nix_stable_24_05
+  srcname: shellcheck
+  visiblename: shellcheck
+  version: 0.10.0
+  origversion: null
+  status: outdated
+  summary: Shell script analysis tool
+  maintainers:
+    - zowoq@github
+  licenses:
+    - GPL-3.0-only
 - repo: nix_stable_24_05
   srcname: shellcheck-minimal
   visiblename: ShellCheck
@@ -1079,37 +1125,11 @@
   licenses:
     - GPL-3.0-only
 - repo: nix_stable_24_05
-  srcname: haskellPackages.ShellCheck
-  visiblename: ShellCheck
-  version: 0.10.0
-  origversion: null
-  status: outdated
-  summary: Shell script analysis tool
-  maintainers:
-    - zowoq@github
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
-- repo: nix_stable_24_05
   srcname: haskellPackages.ShellCheck_0_9_0
   visiblename: ShellCheck
   version: 0.9.0
   origversion: null
   status: legacy
-  summary: Shell script analysis tool
-  maintainers:
-    - zowoq@github
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
-- repo: nix_stable_24_11
-  srcname: haskellPackages.ShellCheck
-  visiblename: ShellCheck
-  version: 0.10.0
-  origversion: null
-  status: outdated
   summary: Shell script analysis tool
   maintainers:
     - zowoq@github
@@ -1139,19 +1159,6 @@
     - zowoq@github
   licenses:
     - GPL-3.0-only
-- repo: nix_stable_24_11
-  srcname: haskellPackages.ShellCheck_0_9_0
-  visiblename: ShellCheck
-  version: 0.9.0
-  origversion: null
-  status: legacy
-  summary: Shell script analysis tool
-  maintainers:
-    - zowoq@github
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
 - repo: nix_stable_25_05
   srcname: shellcheck
   visiblename: shellcheck
@@ -1174,19 +1181,6 @@
     - zowoq@github
   licenses:
     - GPL-3.0-only
-- repo: nix_stable_25_05
-  srcname: haskellPackages.ShellCheck
-  visiblename: ShellCheck
-  version: 0.10.0
-  origversion: null
-  status: outdated
-  summary: Shell script analysis tool
-  maintainers:
-    - zowoq@github
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
 - repo: nix_stable_25_05
   srcname: haskellPackages.ShellCheck_0_9_0
   visiblename: ShellCheck
@@ -1249,19 +1243,6 @@
   categories:
     - haskellPackages
 - repo: nix_stable_26_05
-  srcname: haskellPackages.ShellCheck
-  visiblename: ShellCheck
-  version: 0.11.0
-  origversion: null
-  status: outdated
-  summary: Shell script analysis tool
-  maintainers:
-    - zowoq@github
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
-- repo: nix_stable_26_05
   srcname: shellcheck
   visiblename: ShellCheck
   version: 0.11.0
@@ -1283,6 +1264,19 @@
     - zowoq@github
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_05
+  srcname: haskellPackages.ShellCheck
+  visiblename: ShellCheck
+  version: 0.11.0
+  origversion: null
+  status: outdated
+  summary: Shell script analysis tool
+  maintainers:
+    - zowoq@github
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
 - repo: nix_stable_26_05
   srcname: haskellPackages.ShellCheck_0_9_0
   visiblename: ShellCheck
@@ -1297,19 +1291,6 @@
   categories:
     - haskellPackages
 - repo: nix_stable_26_11
-  srcname: haskellPackages.ShellCheck
-  visiblename: ShellCheck
-  version: 0.11.0
-  origversion: null
-  status: outdated
-  summary: Shell script analysis tool
-  maintainers:
-    - zowoq@github
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - haskellPackages
-- repo: nix_stable_26_11
   srcname: shellcheck
   visiblename: ShellCheck
   version: 0.11.0
@@ -1331,6 +1312,19 @@
     - zowoq@github
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: haskellPackages.ShellCheck
+  visiblename: ShellCheck
+  version: 0.11.0
+  origversion: null
+  status: outdated
+  summary: Shell script analysis tool
+  maintainers:
+    - zowoq@github
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - haskellPackages
 - repo: nix_stable_26_11
   srcname: haskellPackages.ShellCheck_0_10_0
   visiblename: ShellCheck
@@ -1396,9 +1390,9 @@
   srcname: devel/shellcheck
   binname: shellcheck
   visiblename: devel/shellcheck
-  version: 0.11.0
-  origversion: 0.11.0p1
-  status: outdated
+  version: 0.12.0
+  origversion: null
+  status: newest
   summary: shell script analysis tool
   maintainers:
     - caspar@openbsd.org
@@ -1502,15 +1496,6 @@
     - samueloph@debian.org
   categories:
     - misc
-- repo: pclinuxos
-  srcname: shellcheck
-  visiblename: shellcheck
-  version: 0.11.0
-  origversion: 0.11.0-1pclos2026
-  status: outdated
-  summary: Shell script analysis tool
-  categories:
-    - Development/Tools
 - repo: pkgsrc_2026_2
   srcname: shells/shellcheck
   binname: shellcheck
@@ -1577,6 +1562,21 @@
     - samueloph@debian.org
   categories:
     - devel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: shellcheck
+  binnames:
+    - shellcheck
+  visiblename: shellcheck
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - helmut@subdivi.de
+    - samueloph@debian.org
+  categories:
+    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: shellcheck
